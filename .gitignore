@@ -1,0 +1,7 @@
+data/
+*.zip
+*.keras
+*.h5
+*.weights.h5
+.ipynb_checkpoints/
+.env
