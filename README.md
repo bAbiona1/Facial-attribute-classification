@@ -1,6 +1,6 @@
 # Facial Attribute Classification
 
-Master's Deep Learning for IoT coursework exploring multi-label image classification with TensorFlow and Keras.
+A deep learning project comparing convolutional neural networks and transfer learning architectures for multi-label facial attribute classification using TensorFlow and Keras.
 
 ## Objective
 
@@ -23,12 +23,16 @@ These are saved evaluation outputs, not peak epoch values or newly reproduced re
 
 ## Reproduce
 
-Open [the notebook](notebooks/facial-attribute-classification.ipynb) in Google Colab with a GPU runtime. Obtain the course CelebA subset through authorized access and follow the notebook's dataset setup and training cells. The dataset and model weights are not included. Saved text outputs are retained; embedded rich-media outputs are removed to avoid redistributing face images.
+Open [the notebook](notebooks/facial-attribute-classification.ipynb) in Google Colab with a GPU runtime. Obtain the CelebA subset through authorized access and follow the notebook's dataset setup and training cells. The dataset and model weights are not included. Saved text outputs are retained; embedded rich-media outputs are removed to avoid redistributing face images.
 
 ## Limitations
 
 Binary accuracy can conceal class imbalance and subgroup errors. The notebook explores attribute prevalence and makeup-conditioned performance; these observations do not establish causal relationships or general fairness. The final before/after evaluation cells reuse the fine-tuned model, so the comparison above uses the earlier frozen-model evaluation instead. Some original markdown summaries differ from the saved numerical results. No deployment, device latency benchmark or independent test-set performance is claimed.
 
-## Attribution
+## Author
 
-Boluwatife Abiona — Master 2 Internet of Things, 2026–2027. Based on the course practical Multi-Attribute Faces and the CelebA dataset (Liu et al., 2015). Check course and dataset permissions before public redistribution.
+Boluwatife Abiona
+
+## Dataset
+
+CelebA — Liu et al. (2015). [Source attribution](docs/attribution.md)
