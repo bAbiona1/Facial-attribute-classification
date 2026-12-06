@@ -12,6 +12,8 @@ The notebook uses the supplied Eval split, converts labels from -1/1 to 0/1 and 
 
 ## Saved validation results
 
+![Validation binary accuracy across four model configurations](docs/assets/validation-accuracy.svg)
+
 | Architecture | Binary accuracy | Loss |
 | --- | ---: | ---: |
 | CNN | 86.45% | 0.3053 |
